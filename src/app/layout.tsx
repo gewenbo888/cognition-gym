@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Cognition Gym · 思维健身房" }],
     title: "Cognition Gym — A training system for human thinking",
     description: "Diagnose, train, and improve human reasoning. Logic, abstraction, memory, attention, probability, bias.",
     url: "https://cognition-gym.psyverse.fun/",
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Cognition Gym",
     description: "A training system for human thinking, reasoning, and intelligence.",
