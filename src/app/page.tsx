@@ -10,6 +10,8 @@ import { ReplaySystem } from "@/modules/ReplaySystem";
 import { ExpertLibrary } from "@/modules/ExpertLibrary";
 import { CognitiveStateView } from "@/modules/CognitiveStateView";
 import { Coach } from "@/modules/Coach";
+import { WorkingMemory } from "@/modules/WorkingMemory";
+import { DebiasingProtocol } from "@/modules/DebiasingProtocol";
 import { ALL_MODULES, useCognitive } from "@/state/CognitiveStateProvider";
 
 export default function Home() {
@@ -34,6 +36,8 @@ export default function Home() {
                 : tab === "bias" ? T("bias_title")
                 : tab === "replay" ? T("replay_title")
                 : tab === "library" ? T("library_title")
+                : tab === "memory" ? T("wm_title")
+                : tab === "debias" ? T("debias_title")
                 : T("state_title")
               }
               intro={
@@ -43,6 +47,8 @@ export default function Home() {
                 : tab === "bias" ? T("bias_intro")
                 : tab === "replay" ? T("replay_intro")
                 : tab === "library" ? T("library_intro")
+                : tab === "memory" ? T("wm_intro")
+                : tab === "debias" ? T("debias_intro")
                 : T("state_subtitle")
               }
             />
@@ -53,6 +59,8 @@ export default function Home() {
             {tab === "bias" && <BiasLab />}
             {tab === "replay" && <ReplaySystem />}
             {tab === "library" && <ExpertLibrary />}
+            {tab === "memory" && <WorkingMemory />}
+            {tab === "debias" && <DebiasingProtocol />}
             {tab === "state" && (
               <div className="space-y-8">
                 <CognitiveStateView />

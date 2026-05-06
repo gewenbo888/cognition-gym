@@ -11,6 +11,8 @@ const TABS = [
   { id: "replay", k: "nav_replay" },
   { id: "library", k: "nav_library" },
   { id: "state", k: "nav_state" },
+  { id: "memory", k: "nav_memory" },
+  { id: "debias", k: "nav_debias" },
 ] as const;
 
 export type TabId = typeof TABS[number]["id"];

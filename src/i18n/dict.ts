@@ -92,6 +92,13 @@ export const ui = {
     zh: "它是改进人类思维的工具——让推理可见，让非理性的代价下降。",
   },
 
+  nav_memory: { en: "Working Memory", zh: "工作记忆" },
+  nav_debias: { en: "Debiasing", zh: "去偏训练" },
+  wm_title: { en: "Working Memory Trainer", zh: "工作记忆训练" },
+  wm_intro: { en: "Train the cognitive workspace that holds and manipulates information in real time.", zh: "训练实时持有并操作信息的认知工作空间。" },
+  debias_title: { en: "Debiasing Protocol", zh: "去偏协议" },
+  debias_intro: { en: "Structured protocols to actively counter cognitive biases — not just recognize them.", zh: "主动对抗认知偏差的结构化协议——不只是识别，而是纠正。" },
+
   tag_lang: { en: "EN / 中文", zh: "EN / 中文" },
   tag_open: { en: "Open", zh: "打开" },
   tag_close: { en: "Close", zh: "收起" },
