@@ -338,8 +338,8 @@ function Footer() {
           </h3>
           <p className="text-sm text-[var(--ink-soft)] leading-relaxed mb-4 max-w-3xl">
             {lang === "zh"
-              ? "多数独立开发者每月白耗 40 小时与 $240+ SaaS 叠加费，但是经 180 次线上实测，83 款免登 x402 API 与 81 套生产源码仅 $59 打包解锁（单买 $1,739，立省 $1,680）；《现实主权》五卷本数字自贩机 ¥99 / $29 即时交付。"
-              : "Most solo builders lose $240/mo and 40 hours stitching SaaS subscriptions by hand, however across 180 live runs you can unlock all 83 x402 APIs and 81 production source kits for $59 (vs $1,739 individually—save $1,680), or get the Reality Sovereignty treatise (¥99 / $29)."}
+              ? "多数独立开发者每月白耗 40 小时与 $240+ SaaS 叠加费，但是经 180 次线上实测，131 款免登 x402 API 与 129 套生产源码仅 $59 打包解锁（单买 $2,651，立省 $2,592）；《现实主权》五卷本数字自贩机 ¥99 / $29 即时交付。"
+              : "Most solo builders lose $240/mo and 40 hours stitching SaaS subscriptions by hand, however across 180 live runs you can unlock all 83 x402 APIs and 81 production source kits for $59 (vs $2,651 individually—save $2,592), or get the Reality Sovereignty treatise (¥99 / $29)."}
           </p>
           <div className="grid sm:grid-cols-2 gap-3 mb-4">
             <a href="https://psyverse.fun/pay?src=cognition-gym&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-[var(--line)] bg-[var(--bg-elev-2)] p-4 hover:border-[var(--accent)] transition-colors">
@@ -347,14 +347,15 @@ function Footer() {
               <div className="text-sm md:text-base font-semibold mt-1 text-[var(--ink)]">{lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
             </a>
             <a href="https://psyverse.fun/pay?src=cognition-gym&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-[var(--line)] bg-[var(--bg-elev-2)] p-4 hover:border-[var(--accent)] transition-colors">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-dim)]">{lang === "zh" ? "生产源码合辑 · $59 对比 $1,739" : "PRODUCTION BUNDLE · $59 VS $1,739"}</div>
-              <div className="text-sm md:text-base font-semibold mt-1 text-[var(--ink)]">{lang === "zh" ? "Sovereign AI Hub（83 工具 · 81 源码包）→" : "Sovereign AI Hub (83 Tools · 81 Kits) →"}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-dim)]">{lang === "zh" ? "生产源码合辑 · $59 对比 $2,651" : "PRODUCTION BUNDLE · $59 VS $2,651"}</div>
+              <div className="text-sm md:text-base font-semibold mt-1 text-[var(--ink)]">{lang === "zh" ? "Sovereign AI Hub（131 工具 · 129 源码包）→" : "Sovereign AI Hub (131 Tools · 129 Kits) →"}</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs text-[var(--ink-soft)]">
             <a href="https://sovereign-ai.psyverse.fun/?src=cognition-gym" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] underline underline-offset-4">
-              {lang === "zh" ? "83 款在线 MCP/x402 工具 ↗" : "83 Live MCP/x402 Tools ↗"}
+              {lang === "zh" ? "131 款在线 MCP/x402 工具 ↗" : "131 Live MCP/x402 Tools ↗"}
             </a>
+            <a href="https://sovereign-ai.psyverse.fun/?tier=starter&src=cognition-gym#bundle-checkout" target="_blank" rel="noopener noreferrer" className="underline decoration-current/40 hover:opacity-100">{lang === "zh" ? "$9 核心 5 件套体验包 ↗" : "$9 Top-5 Starter Pack ↗"}</a>
             <a href="https://ai-for-money.psyverse.fun/?src=cognition-gym" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] underline underline-offset-4">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
             </a>
